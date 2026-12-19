@@ -1,0 +1,13 @@
+# Automatically generated Klipper backups
+printer-[0-9]*.cfg
+*.bak
+
+# Temporary files
+*.tmp
+*.swp
+
+# Sensitive information
+*.key
+*.pem
+*.secrets
+.env
